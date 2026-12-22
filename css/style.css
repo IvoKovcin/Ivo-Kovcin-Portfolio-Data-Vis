@@ -1,0 +1,95 @@
+/* My one colour, blue */
+:root {
+    --blue: #1a7ea2;
+    --blue-dark: #173d4b;
+}
+
+/* A lighter blue in dark mode */
+[data-bs-theme="dark"] {
+    --blue: #42b0d4;
+    --blue-dark: #89d8f3;
+}
+
+a {
+    color: var(--blue);
+}
+
+/* Space and a thin line between sections */
+.page-section {
+    padding: 48px 0;
+    scroll-margin-top: 60px;
+    border-top: 1px solid var(--bs-border-color);
+}
+
+/* Bold section headings */
+.page-section h2 {
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+/* Shorter lines of text are easier to read */
+.page-section p {
+    max-width: 70ch;
+}
+
+/* The menu link of the section on screen turns blue */
+.navbar {
+    --bs-navbar-active-color: var(--blue);
+}
+
+.profile-photo {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+}
+
+/* Big blue icons in the hobbies list */
+#hobbies .bi {
+    font-size: 2rem;
+    color: var(--blue);
+}
+
+/* Job photos, same size side by side */
+.job-photo {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+/* Blue coloured buttons */
+.btn-blue,
+.btn-outline-blue {
+    --bs-btn-border-color: var(--blue);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: var(--blue-dark);
+    --bs-btn-hover-border-color: var(--blue-dark);
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: var(--blue);
+    --bs-btn-active-border-color: var(--blue);
+}
+
+.btn-blue {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: var(--blue);
+}
+
+.btn-outline-blue {
+    --bs-btn-color: var(--blue);
+}
+
+/* Dark mode: dark text */
+[data-bs-theme="dark"] .btn-blue,
+[data-bs-theme="dark"] .btn-outline-blue {
+    --bs-btn-hover-color: #000;
+    --bs-btn-active-color: #000;
+}
+
+[data-bs-theme="dark"] .btn-blue {
+    --bs-btn-color: #000;
+}
+
+.accordion {
+    --bs-accordion-active-color: var(--blue);
+    --bs-accordion-active-bg: transparent;
+}

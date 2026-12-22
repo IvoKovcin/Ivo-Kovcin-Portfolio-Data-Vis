@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ivo Kovcin | Portfolio</title>
+    <!-- Bootstrap and Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <!-- My styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#siteMenu">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top bg-body border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">Ivo Kovcin</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteMenu"
+                aria-controls="siteMenu" aria-expanded="false" aria-label="Open navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="siteMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#hobbies">Hobbies</a></li>
+                </ul>
+                <!-- Dark mode button -->
+                <button id="modeButton" class="btn btn-outline-blue btn-sm ms-lg-3 my-2 my-lg-0" type="button">Dark mode</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header id="home" class="container text-center py-5">
+        <a href="https://www.linkedin.com/in/ivo-kovcin" target="_blank" rel="noopener">
+            <img src="images/profile.jpg" alt="Photo of Ivo"
+                class="profile-photo rounded-circle mb-4" width="160" height="160">
+        </a>
+        <p id="greeting" class="text-body-secondary mb-0">Hello, I'm</p>
+        <h1 class="display-5 fw-bold">Ivo Kovcin</h1>
+        <p class="lead mb-1">Final-year Computing student at TU Dublin with hands-on IT support experience working for the Government<br>Aiming to become a software engineer, full-stack developer</p>
+        <p class="text-body-secondary mb-4">Open to graduate roles in software development and IT</p>
+        <a href="#projects" class="btn btn-blue me-2">View my projects</a>
+        <!-- Opens the contact card -->
+        <button type="button" class="btn btn-outline-blue" data-bs-toggle="modal" data-bs-target="#contactCard">Get in touch</button>
+    </header>
+
+    <main id="main" class="container">
+
+        <!-- About me -->
+        <section id="about" class="page-section">
+            <h2>About me</h2>
+            <p>
+                I'm a final-year Computing student at Technological University Dublin. I enjoy tinkering with technology and facing challenges.
+                During my work placement in 2026 I was an ICT intern at The State Laboratory. In my free time,
+                I film and photograph shows for the Drama Society and document everyday life in Dublin.
+            </p>
+        </section>
+
+        <!-- Projects, the cards come from script.js -->
+        <section id="projects" class="page-section">
+            <h2>Projects</h2>
+            <!-- Project group buttons -->
+            <div class="d-flex flex-wrap gap-2 mb-2">
+                <button type="button" class="btn btn-outline-blue group-btn active" data-group="all">All</button>
+                <button type="button" class="btn btn-outline-blue group-btn" data-group="year4">4th year</button>
+                <button type="button" class="btn btn-outline-blue group-btn" data-group="year2">2nd year</button>
+                <button type="button" class="btn btn-outline-blue group-btn" data-group="hackathon">Hackathons</button>
+                <button type="button" class="btn btn-outline-blue group-btn" data-group="creative">Creative</button>
+            </div>
+            <p id="projectsShown" class="small text-body-secondary"></p>
+            <div id="projectCards" class="row g-4"></div>
+        </section>
+
+        <!-- Work experience -->
+        <section id="experience" class="page-section">
+            <h2>Work experience</h2>
+            <div class="accordion" id="jobs">
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#job1">
+                            ICT Intern | The State Laboratory | Jan - Sep 2026
+                        </button>
+                    </h3>
+                    <div id="job1" class="accordion-collapse collapse show" data-bs-parent="#jobs">
+                        <div class="accordion-body">
+                            <p>Worked in a highly skilled team focused on facility operations. Maintained strict secrecy with tasks and day to day operations. Deployed systems, maintained servers and networking equipment. Fixed hardware and software issues for laboratory staff. Audited hardware storage, performed new systems intake and disposal of decommissioned systems. Revievet autonomy of daily operations and received long term projects that had to be incrementally progressed.</p>
+                            <!-- Two photos of my placement -->
+                            <div class="row g-2">
+                                <div class="col-6 col-lg-4">
+                                    <img src="images/statelab1.jpg" class="job-photo rounded" width="800" height="600" loading="lazy"
+                                        alt="Photo 1 The State Laboratory">
+                                </div>
+                                <div class="col-6 col-lg-4">
+                                    <img src="images/statelab2.jpg" class="job-photo rounded" width="800" height="600" loading="lazy"
+                                        alt="Photo 2 The State Laboratory">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#job2">
+                            Student Ambassador & Tutor | TU Dublin | Aug 2024 - present
+                        </button>
+                    </h3>
+                    <div id="job2" class="accordion-collapse collapse" data-bs-parent="#jobs">
+                        <div class="accordion-body">Tutored 10+ students in computing and maths, answered first-year students' questions and guided campus tours for 100+ visitors.</div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#job3">
+                            PC & Laptop Repair | Friends and family | Ongoing
+                        </button>
+                    </h3>
+                    <div id="job3" class="accordion-collapse collapse" data-bs-parent="#jobs">
+                        <div class="accordion-body">Built custom PCs for friends, repaired and upgraded laptops and desktops, replaced thermal paste and pads on graphics cards, and helped with everyday IT problems.</div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#job4">
+                            Crew Member | McDonald's | Aug 2025 - present
+                        </button>
+                    </h3>
+                    <div id="job4" class="accordion-collapse collapse" data-bs-parent="#jobs">
+                        <div class="accordion-body">I work in a team of 20+ staff serving 1,000+ customers a day, solving problems quickly under pressure.</div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#job5">
+                            IT Support (volunteer) | CLV High School | 2021 - 2023
+                        </button>
+                    </h3>
+                    <div id="job5" class="accordion-collapse collapse" data-bs-parent="#jobs">
+                        <div class="accordion-body">Fixed daily IT problems for teachers, prepared computers for exams and ran the audiovisual equipment for 15+ school events.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills and achievements -->
+        <section id="skills" class="page-section">
+            <h2>Skills & achievements</h2>
+            <div class="row g-4">
+                <div class="col-md-7">
+                    <p class="mb-2"><strong>Programming:</strong>
+                        <span class="badge text-bg-secondary">Python</span> <span class="badge text-bg-secondary">C#</span>
+                        <span class="badge text-bg-secondary">JavaScript</span> <span class="badge text-bg-secondary">Lua</span>
+                        <span class="badge text-bg-secondary">SQL</span></p>
+                    <p class="mb-2"><strong>Web & data:</strong>
+                        <span class="badge text-bg-secondary">Django</span> <span class="badge text-bg-secondary">Blazor</span>
+                        <span class="badge text-bg-secondary">HTML & CSS</span> <span class="badge text-bg-secondary">Bootstrap</span>
+                        <span class="badge text-bg-secondary">Neo4j</span> <span class="badge text-bg-secondary">Tableau</span></p>
+                    <p class="mb-2"><strong>Hardware & IT:</strong>
+                        <span class="badge text-bg-secondary">PC building</span> <span class="badge text-bg-secondary">Laptop repair</span>
+                        <span class="badge text-bg-secondary">GPU maintenance</span> <span class="badge text-bg-secondary">IT support</span></p>
+                    <p class="mb-2"><strong>Creative:</strong>
+                        <span class="badge text-bg-secondary">Photography</span> <span class="badge text-bg-secondary">Video recording</span>
+                        <span class="badge text-bg-secondary">Video editing</span></p>
+                    <p class="mb-0"><strong>Languages:</strong> Polish (native), English (C1), Serbian (A2)</p>
+                </div>
+                <div class="col-md-5">
+                    <ul class="list-group">
+                        <li class="list-group-item">CompTIA Security+ <span class="badge text-bg-warning">In progress</span></li>
+                        <li class="list-group-item">Fundamentals of Deep Learning - NVIDIA (2023)</li>
+                        <li class="list-group-item">Only first-year team at a hackathon of 12+ groups (2023)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education and module grades -->
+        <section id="education" class="page-section">
+            <h2>Education</h2>
+            <p class="mb-1"><strong>BSc in Computing</strong> - Technological University Dublin</p>
+            <p class="text-body-secondary">September 2023 - present (final year)</p>
+
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <h3 class="h6">Year 1</h3>
+                    <table class="table table-sm table-striped">
+                        <thead><tr><th scope="col">Module</th><th scope="col">Grade</th></tr></thead>
+                        <tbody>
+                            <tr><td>Computer Architecture</td><td>A</td></tr>
+                            <tr><td>Critical Skills Development</td><td>A</td></tr>
+                            <tr><td>Business & Information Systems</td><td>A</td></tr>
+                            <tr><td>Discrete Mathematics 1</td><td>A</td></tr>
+                            <tr><td>Software Development 1</td><td>A</td></tr>
+                            <tr><td>Visual Design & User Experience</td><td>A</td></tr>
+                            <tr><td>Social Media Communications</td><td>B+</td></tr>
+                            <tr><td>Database Fundamentals</td><td>A</td></tr>
+                            <tr><td>Operating Systems Fundamentals</td><td>A</td></tr>
+                            <tr><td>Statistics</td><td>A</td></tr>
+                            <tr><td>Software Development 2</td><td>A</td></tr>
+                            <tr><td>Object Oriented Systems Analysis</td><td>A</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="col-md-6">
+                    <h3 class="h6">Year 2</h3>
+                    <table class="table table-sm table-striped">
+                        <thead><tr><th scope="col">Module</th><th scope="col">Grade</th></tr></thead>
+                        <tbody>
+                            <tr><td>Advanced Database Technologies</td><td>B+</td></tr>
+                            <tr><td>Discrete Mathematics 2</td><td>A</td></tr>
+                            <tr><td>Network Fundamentals</td><td>A</td></tr>
+                            <tr><td>Software Quality Assurance & Testing</td><td>A</td></tr>
+                            <tr><td>Software Development 3</td><td>B</td></tr>
+                            <tr><td>Client-side Web Development</td><td>B</td></tr>
+                            <tr><td>Database Administration & Analysis</td><td>B+</td></tr>
+                            <tr><td>Management Science</td><td>A</td></tr>
+                            <tr><td>Routing & Switching Essentials</td><td>B+</td></tr>
+                            <tr><td>Project</td><td>B</td></tr>
+                            <tr><td>Information Security</td><td>B+</td></tr>
+                            <tr><td>Software Development 4</td><td>B+</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="col-md-6">
+                    <h3 class="h6">Year 3</h3>
+                    <table class="table table-sm table-striped">
+                        <thead><tr><th scope="col">Module</th><th scope="col">Grade</th></tr></thead>
+                        <tbody>
+                            <tr><td>Operating Systems</td><td>A</td></tr>
+                            <tr><td>Big Data Technologies</td><td>B</td></tr>
+                            <tr><td>Sustainable Data Structures & Algorithms</td><td>C</td></tr>
+                            <tr><td>Digital Transformation</td><td>A</td></tr>
+                            <tr><td>Server-Side Web Development</td><td>B</td></tr>
+                            <tr><td>Work Placement - The State Laboratory</td><td>N/A</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="col-md-6">
+                    <h3 class="h6">Year 4</h3>
+                    <table class="table table-sm table-striped">
+                        <thead><tr><th scope="col">Module</th><th scope="col">Grade</th></tr></thead>
+                        <tbody>
+                            <tr><td>Final Project</td><td>In progress</td></tr>
+                            <tr><td>Software Architecture</td><td>In progress</td></tr>
+                            <tr><td>Ethics & IT/Data Governance</td><td>In progress</td></tr>
+                            <tr><td>Deep Learning & ML Ops</td><td>In progress</td></tr>
+                            <tr><td>Algorithmic Analysis</td><td>In progress</td></tr>
+                            <tr><td>Data Visualisation</td><td>In progress</td></tr>
+                            <tr><td>Enterprise Performance Architecture</td><td>In progress</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="page-section">
+            <h2>Contact me</h2>
+            <p>I'm looking for a graduate role in software development or IT.</p>
+            <ul class="list-unstyled">
+                <li><i class="bi bi-envelope me-2"></i><a href="mailto:ivo.kovcin@gmail.com">ivo.kovcin@gmail.com</a></li>
+                <li><i class="bi bi-telephone me-2"></i><a href="tel:+353834705246">+353 83 470 5246</a></li>
+                <li><i class="bi bi-linkedin me-2"></i><a href="https://www.linkedin.com/in/ivo-kovcin" target="_blank" rel="noopener">linkedin.com/in/ivo-kovcin</a></li>
+                <li><i class="bi bi-github me-2"></i><a href="https://github.com/IvoKovcin" target="_blank" rel="noopener">github.com/IvoKovcin</a></li>
+                <li><i class="bi bi-geo-alt me-2"></i>Dublin, Ireland</li>
+            </ul>
+            <button type="button" class="btn btn-blue" data-bs-toggle="modal" data-bs-target="#contactCard">Show contact card</button>
+        </section>
+
+        <!-- Hobbies -->
+        <section id="hobbies" class="page-section">
+            <h2>Hobbies & interests</h2>
+            <div class="row row-cols-2 row-cols-md-4 g-3 text-center">
+                <div class="col"><i class="bi bi-controller"></i><p>Game development (Lua)</p></div>
+                <div class="col"><i class="bi bi-camera"></i><p>Photography</p></div>
+                <div class="col"><i class="bi bi-camera-video"></i><p>Video production</p></div>
+                <div class="col"><i class="bi bi-ticket-perforated"></i><p>Drama Society</p></div>
+                <div class="col"><i class="bi bi-lightning-charge"></i><p>Weightlifting Club</p></div>
+                <div class="col"><i class="bi bi-bullseye"></i><p>Archery Club</p></div>
+                <div class="col"><i class="bi bi-music-note-beamed"></i><p>Violin</p></div>
+                <div class="col"><i class="bi bi-book"></i><p>Book Club</p></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-top py-4 text-center small">
+        2026 Ivo Kovcin
+    </footer>
+
+    <!-- Contact card pop-up -->
+    <div class="modal fade" id="contactCard" tabindex="-1" role="dialog" aria-labelledby="contactCardTitle">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="contactCardTitle">Ivo Kovcin</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <ul class="list-group">
+                        <li class="list-group-item"><i class="bi bi-envelope me-2"></i><a href="mailto:ivo.kovcin@gmail.com">ivo.kovcin@gmail.com</a></li>
+                        <li class="list-group-item"><i class="bi bi-telephone me-2"></i><a href="tel:+353834705246">+353 83 470 5246</a></li>
+                        <li class="list-group-item"><i class="bi bi-linkedin me-2"></i><a href="https://www.linkedin.com/in/ivo-kovcin" target="_blank" rel="noopener">linkedin.com/in/ivo-kovcin</a></li>
+                        <li class="list-group-item"><i class="bi bi-github me-2"></i><a href="https://github.com/IvoKovcin" target="_blank" rel="noopener">github.com/IvoKovcin</a></li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <a href="mailto:ivo.kovcin@gmail.com" class="btn btn-blue">Email me</a>
+                    <button type="button" class="btn btn-outline-blue" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS, then my JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
